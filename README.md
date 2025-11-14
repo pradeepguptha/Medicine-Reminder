@@ -1,27 +1,19 @@
 # Medicine Reminder Web App
 
-A full-stack (Node.js + Express + MongoDB) Medicine Reminder Web App scaffold created by ChatGPT.
+A full-stack (Node.js + Express + MongoDB) Medicine Reminder Web App.
 
 ## What's included
-- `backend/` - Express server, Mongoose models, routes, controllers, simple scheduler (simulated).
-- `frontend/` - Minimal HTML/CSS/JS pages for Login, Dashboard, Add Medicine, Reminders, History.
-- `postman_collection.json` - Example endpoints (manual).
-- `package.json` - Backend dependencies.
-- `README` with instructions.
+- `backend/` – Express server, Mongoose models, routes, controllers, simple scheduler (simulated).
+- `frontend/` – Minimal HTML/CSS/JS pages for Login, Dashboard, Add Medicine, Reminders, History.
+- `postman_collection.json` – Example API endpoints.
+- `package.json` – Backend dependencies.
+- `README.md` – Instructions.
 
-## Quick start (backend)
-1. Ensure Node.js (v16+) and MongoDB are installed / accessible.
-2. Run:
-```bash
-cd backend
-npm install
-cp .env.example .env   # edit MONGO_URL and JWT_SECRET if needed
-node server.js
-```
-3. Server runs on `http://localhost:4000`
-
-## Frontend
-Open `frontend/index.html` in your browser. The frontend uses the API at `http://localhost:4000/api/...` by default.
-
-## Notes
-- This scaffold is for hackathon / prototype purposes. Improve validation, error handling and security for production.
+## Quick Start (Backend)
+1. Ensure **Node.js (v16+)** and **MongoDB** are installed or accessible.
+2. Start backend:
+   ```bash
+   cd backend
+   npm install
+   cp .env.example .env   # set MONGO_URL and JWT_SECRET
+   node server.js
